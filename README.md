@@ -2,6 +2,8 @@
 
 A curated collection of important AI websites, tools, platforms, and resources.
 
+**V. 1026**
+
 ## Table of Contents
 
 - [General AI Assistants](#general-ai-assistants)
@@ -35,6 +37,8 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [DeepSeek](https://chat.deepseek.com/) | AI assistant and model platform from DeepSeek |
 | [Meta AI](https://www.meta.ai/) | Meta's consumer AI assistant |
 | [Le Chat](https://chat.mistral.ai/) | Mistral's conversational AI assistant |
+| [Kimi](https://www.kimi.com/) | Moonshot AI's assistant for long-context reasoning, coding, and agentic tasks |
+| [Qwen Chat](https://chat.qwen.ai/) | Alibaba's AI assistant for chat, coding, documents, and multimodal tasks |
 
 ## AI Search & Research
 
@@ -57,12 +61,13 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [OpenAI Codex](https://openai.com/codex/) | AI coding agent from OpenAI |
 | [Google Jules](https://jules.google/) | Google's AI coding agent |
 | [Replit](https://replit.com/) | Browser-based development environment with AI coding capabilities |
-| [Windsurf](https://windsurf.com/) | AI-powered development environment |
+| [Devin Desktop](https://devin.ai/desktop) | Cognition's AI development environment (formerly Windsurf) |
 | [v0](https://v0.dev/) | AI interface and application generation from Vercel |
 | [Bolt](https://bolt.new/) | AI-powered web application builder |
 | [Lovable](https://lovable.dev/) | AI application builder for creating full-stack products |
 | [Aider](https://aider.chat/) | Open-source AI pair programming tool |
-| [Agent QA](https://github.com/vostride/agent-qa) | The self-improving QA agent for natural-language web and mobile app tests |
+| [OpenCode](https://opencode.ai/) | Open-source AI coding agent for the terminal |
+| [agent-qa](https://github.com/vostride/agent-qa) | Self-improving QA agent for natural-language web and mobile tests, with memidex memory |
 
 ## AI Image Generation
 
@@ -73,7 +78,7 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [Ideogram](https://ideogram.ai/) | AI image generation with strong typography and graphic design capabilities |
 | [Leonardo.Ai](https://leonardo.ai/) | AI image generation and creative production platform |
 | [Recraft](https://www.recraft.ai/) | AI design and image generation with strong vector and brand-asset workflows |
-| [Google ImageFX](https://labs.google/fx/tools/image-fx) | Google's experimental AI image generation tool |
+| [Google Flow](https://flow.google.com/) | Google's AI creative studio for images and video (Nano Banana and Veo) |
 | [FLUX](https://blackforestlabs.ai/) | Generative image models from Black Forest Labs |
 
 ## AI Video
@@ -88,6 +93,7 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [HeyGen](https://www.heygen.com/) | AI avatars, video generation, and translation |
 | [Synthesia](https://www.synthesia.io/) | AI avatar and business video platform |
 | [Descript](https://www.descript.com/) | AI-powered video and audio editing |
+| [Higgsfield](https://higgsfield.ai/) | AI video and image generation with agentic multi-scene production |
 
 ## AI Audio & Voice
 
@@ -95,9 +101,8 @@ A curated collection of important AI websites, tools, platforms, and resources.
 |---|---|
 | [ElevenLabs](https://elevenlabs.io/) | AI voice generation, speech, dubbing, and audio |
 | [Suno](https://suno.com/) | AI music generation |
-| [Udio](https://udio.com/) | AI music creation |
 | [Adobe Podcast](https://podcast.adobe.com/) | AI-powered audio enhancement and podcast tools |
-| [PlayAI](https://play.ai/) | AI voice and conversational audio technology |
+| [Fish Audio](https://fish.audio/) | AI text-to-speech and voice cloning |
 
 ## AI Design & Creative Tools
 
@@ -119,7 +124,8 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [Make](https://www.make.com/) | Visual automation and AI workflow platform |
 | [Lindy](https://www.lindy.ai/) | AI agents for business workflows |
 | [Manus](https://manus.im/) | General-purpose AI agent platform |
-| [Perplexity Computer](https://www.perplexity.ai/) | Agentic environment for research, analysis, and computer tasks |
+| [Perplexity Computer](https://www.perplexity.ai/products/computer) | Agentic environment for research, analysis, and computer tasks |
+| [Genspark](https://www.genspark.ai/) | AI agent workspace for research, slides, docs, and tasks |
 
 ## AI Models & APIs
 
@@ -131,9 +137,6 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [xAI](https://x.ai/) | Grok models and AI infrastructure |
 | [Mistral AI](https://mistral.ai/) | Open and commercial AI models and APIs |
 | [Cohere](https://cohere.com/) | Enterprise AI models and retrieval technology |
-| [Meta AI](https://ai.meta.com/) | Meta's AI research, models, and open-source initiatives |
-| [DeepSeek](https://www.deepseek.com/) | AI models and research |
-| [Hugging Face](https://huggingface.co/) | Open AI models, datasets, demos, and ML tooling |
 
 ## AI Developer Platforms
 
@@ -142,6 +145,7 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [Google AI Studio](https://aistudio.google.com/) | Build and experiment with Google's Gemini models |
 | [OpenAI Platform](https://platform.openai.com/) | APIs and developer tools for OpenAI models |
 | [Anthropic Console](https://console.anthropic.com/) | Build and test applications with Claude |
+| [OpenRouter](https://openrouter.ai/) | Single API for hundreds of AI models across providers |
 | [Replicate](https://replicate.com/) | Run and deploy AI models through APIs |
 | [Together AI](https://www.together.ai/) | Cloud platform for open AI models |
 | [Groq](https://groq.com/) | High-speed inference infrastructure |
@@ -157,7 +161,6 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [Notion AI](https://www.notion.com/product/ai) | AI integrated into notes, docs, databases, and knowledge management |
 | [Grammarly](https://www.grammarly.com/) | AI writing and communication assistant |
 | [Jasper](https://www.jasper.ai/) | AI platform for marketing content |
-| [Copy.ai](https://www.copy.ai/) | AI-powered marketing and workflow automation |
 | [Writer](https://writer.com/) | Enterprise generative AI platform |
 | [Otter.ai](https://otter.ai/) | AI meeting transcription and notes |
 | [Granola](https://www.granola.ai/) | AI meeting notes and transcription |
@@ -169,9 +172,8 @@ A curated collection of important AI websites, tools, platforms, and resources.
 |---|---|
 | [Hugging Face](https://huggingface.co/) | Central hub for open models, datasets, papers, and AI applications |
 | [GitHub](https://github.com/) | Source code and open-source AI projects |
-| [Papers with Code](https://paperswithcode.com/) | AI research papers linked to implementations and benchmarks |
 | [arXiv](https://arxiv.org/) | Preprint research repository |
-| [LMSYS Chatbot Arena](https://lmarena.ai/) | Community evaluation and comparison of AI models |
+| [Arena](https://arena.ai/) | Community evaluation and comparison of AI models (formerly LMArena) |
 | [Artificial Analysis](https://artificialanalysis.ai/) | Independent AI model and infrastructure analysis |
 
 ## AI News & Discovery
@@ -196,12 +198,11 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [Microsoft Learn AI](https://learn.microsoft.com/training/ai/) | AI and Azure learning resources |
 | [Anthropic Academy](https://www.anthropic.com/learn) | Courses and resources for building with Claude |
 
+<br>
+<br>
 
+"More human than human."
 
-
-
----
-
-U: SEP222026
-
+<br>
+<br>
 
