@@ -93,6 +93,7 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [Synthesia](https://www.synthesia.io/) | AI avatar and business video platform |
 | [Descript](https://www.descript.com/) | AI-powered video and audio editing |
 | [Higgsfield](https://higgsfield.ai/) | AI video and image generation with agentic multi-scene production |
+| [LobbyClip](https://www.lobbyclip.com/) | Two-photo hotel-lobby duo videos for friends, couples or pets; free photo-layout previews and paid MP4 generation |
 
 ## AI Audio & Voice
 
