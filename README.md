@@ -39,6 +39,8 @@ A curated collection of important AI websites, tools, platforms, and resources.
 | [Le Chat](https://chat.mistral.ai/) | Mistral's conversational AI assistant |
 | [Kimi](https://www.kimi.com/) | Moonshot AI's assistant for long-context reasoning, coding, and agentic tasks |
 | [Qwen Chat](https://chat.qwen.ai/) | Alibaba's AI assistant for chat, coding, documents, and multimodal tasks |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat by Seb AI Inc, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API |
+
 
 ## AI Search & Research
 
